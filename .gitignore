@@ -1,0 +1,9 @@
+# Original photos: kept on this computer, not used by the website (it uses the .webp copies)
+images/*.jpg
+images/*.jpeg
+images/Victoria island */
+images/Renderings/
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store

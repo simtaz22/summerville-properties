@@ -1,0 +1,20 @@
+# Security headers, applied automatically when the site is hosted on Netlify.
+# (GitHub Pages ignores this file; the same protections are set in each page's <meta> tags.)
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://www.openstreetmap.org; connect-src 'self' https://formspree.io; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Caching: returning visitors reuse files instead of downloading them again.
+# Fonts and the animation library never change, so browsers keep them for a year.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/js/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+# Photos are kept for a week. If you replace a photo but keep its file name, add or bump "?v=" after
+# the file name where it is used (e.g. hero-1.webp?v=4) so visitors get the new one straight away.
+/images/*
+  Cache-Control: public, max-age=604800

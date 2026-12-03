@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Security: browsers only run this site's own scripts and load nothing from elsewhere except the map -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://www.openstreetmap.org; connect-src 'self' https://formspree.io; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Property details | Summerville Properties</title>
+  <meta name="description" content="Photos, features, location and free viewings for this Summerville Properties listing.">
+  <meta name="theme-color" content="#0b0e36">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Summerville Properties">
+  <meta property="og:title" content="Property details | Summerville Properties">
+  <meta property="og:description" content="Photos, features, location and free viewings for this Summerville Properties listing.">
+  <meta property="og:image" content="images/hero-1.webp">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  
+  <!-- Shared styles, then this page's own styles -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/property.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <!-- Scripts: content data → animation library → shared code → this page's code (defer: downloaded together, run in order once the page is read) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/global.js" defer></script>
+  <script src="js/property.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" data-static-solid="true" data-header>
+  <div class="site-header__inner">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-open><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg><span>Menu</span></button>
+    <a class="site-header__logo" href="index.html" aria-label="Summerville Properties: home"><span class="logo"><img class="logo__mark" src="images/logo-mark-256.png" alt="" width="214" height="256"><span class="logo__word"><span>Summerville</span><span>Properties</span></span></span></a>
+    <div class="site-header__actions">
+      <a class="icon-btn icon-btn--glass" href="tel:+2349168849997" aria-label="Call Summerville Properties"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+      <a class="btn btn--gold btn--sm header-cta" href="contact.html">Speak to an Agent</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MENU OVERLAY ============ -->
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden data-menu>
+  <div class="menu__panel on-dark">
+    <div class="menu__top">
+      <button class="menu-btn" type="button" data-menu-close><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Close</span></button>
+      <a class="site-header__logo" href="index.html" aria-label="Summerville Properties: home"><span class="logo"><img class="logo__mark" src="images/logo-mark-256.png" alt="" width="214" height="256"><span class="logo__word"><span>Summerville</span><span>Properties</span></span></span></a>
+      <span aria-hidden="true"></span>
+    </div>
+    <div class="menu__body container">
+      <nav aria-label="Primary">
+        <ol class="menu__nav" role="list">
+          <li data-menu-item><a class="menu__link" href="index.html"><span class="menu__index num" aria-hidden="true">01</span><span>Home</span></a></li>
+          <li data-menu-item><a class="menu__link" href="properties.html?mode=sale"><span class="menu__index num" aria-hidden="true">02</span><span>Buy a Property</span></a></li>
+          <li data-menu-item><a class="menu__link" href="properties.html?mode=rent"><span class="menu__index num" aria-hidden="true">03</span><span>Rent a Property</span></a></li>
+          <li data-menu-item><a class="menu__link" href="sell.html"><span class="menu__index num" aria-hidden="true">04</span><span>Sell Your Property</span></a></li>
+          <li data-menu-item><a class="menu__link" href="about.html"><span class="menu__index num" aria-hidden="true">05</span><span>About Us</span></a></li>
+          <li data-menu-item><a class="menu__link" href="contact.html"><span class="menu__index num" aria-hidden="true">06</span><span>Contact</span></a></li>
+        </ol>
+      </nav>
+      <aside class="menu__aside" data-menu-item>
+        <p class="menu__label">Popular areas</p>
+        <ul class="menu__list" role="list">
+          <li><a href="properties.html?city=Lagos">Lagos <span>Lekki · Ikoyi · VI</span></a></li>
+          <li><a href="properties.html?city=Abuja">Abuja <span>Maitama · Asokoro · Wuse 2</span></a></li>
+        </ul>
+        <p class="menu__label">Talk to us</p>
+        <ul class="menu__list menu__contact" role="list">
+          <li><a href="tel:+2349168849997"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(+234) 916-884-9997</a></li>
+          <li><a href="mailto:contact@summervilleproperty.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@summervilleproperty.com</a></li>
+          <li><a href="https://wa.me/2349168849997" target="_blank" rel="noopener" data-wa-link><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M19.1 4.9A9.9 9.9 0 0 0 3.6 16.8L2.2 22l5.3-1.4a9.9 9.9 0 0 0 4.7 1.2 9.9 9.9 0 0 0 7-16.9zM12.2 20.1a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3.1-.2-.3a8.2 8.2 0 1 1 7 3.9zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.8 6.8 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>Chat on WhatsApp</a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<main id="main" tabindex="-1" class="pdp">
+<div class="container pdp__top">
+  <nav class="crumbs crumbs--dark" aria-label="Breadcrumb"><ol role="list"><li><a href="index.html">Home</a></li><li><a href="properties.html" data-p="crumb-mode">Properties</a></li><li aria-current="page" data-p="title-crumb">Property</li></ol></nav>
+</div>
+
+<!-- Shown if the link points to a property that doesn't exist -->
+<section class="container pdp-missing" data-missing hidden>
+  <h1 class="h2">We couldn’t find that property</h1>
+  <p class="subtitle">It may have been sold or let. Browse what’s available now.</p>
+  <a class="btn btn--gold" href="properties.html">See all properties</a>
+</section>
+
+<article class="container pdp__body" data-property>
+  <header class="pdp-head">
+    <div>
+      <span class="eyebrow" data-p="mode-label">For Sale</span>
+      <h1 class="pdp-head__title" data-p="title">Property</h1>
+      <p class="pdp-head__loc"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-p="location"></span></p>
+    </div>
+    <div class="pdp-head__price"><span class="pdp-head__price-label" data-p="price-label">Price</span><p class="num" data-p="price"></p></div>
+  </header>
+
+  <div class="gallery" data-gallery>
+    <div class="gallery__main media" data-gallery-main></div>
+    <div class="gallery__thumbs" role="group" aria-label="Choose photo" data-gallery-thumbs></div>
+  </div>
+
+  <div class="pdp__layout">
+    <div class="pdp__main">
+      <dl class="facts" data-facts></dl>
+      <section class="pdp-block" aria-labelledby="desc-title">
+        <h2 class="h3" id="desc-title">About this property</h2>
+        <p class="body-lg" data-p="description"></p>
+      </section>
+      <section class="pdp-block" aria-labelledby="feat-title">
+        <h2 class="h3" id="feat-title">Features</h2>
+        <ul class="features" role="list" data-features></ul>
+      </section>
+      <section class="pdp-block" aria-labelledby="map-title">
+        <h2 class="h3" id="map-title">Location</h2>
+        <p class="body" data-p="map-note"></p>
+        <div class="map" data-map></div>
+      </section>
+      <section class="pdp-block" aria-labelledby="included-title">
+        <h2 class="h3" id="included-title">Included with Summerville, free</h2>
+        <ol class="promises promises--compact" role="list"><li><span class="promise__num num">01</span><p class="promise__title">No registration fees</p><p class="promise__text">No hidden charges or unnecessary costs.</p></li><li><span class="promise__num num">02</span><p class="promise__title">Property appraisals</p><p class="promise__text">In-depth appraisals, at no cost to you.</p></li><li><span class="promise__num num">03</span><p class="promise__title">Walk-through inspections</p><p class="promise__text">Personalised walk-throughs, at no cost to you.</p></li><li><span class="promise__num num">04</span><p class="promise__title">Dedicated guidance</p><p class="promise__text">Support from our team as you buy or sell with confidence.</p></li></ol>
+      </section>
+    </div>
+
+    <aside class="pdp__aside" id="viewing" aria-labelledby="viewing-title">
+      <div class="form-card form-card--white viewing">
+        <div class="agent">
+          <span class="agent__avatar"><img src="images/logo-mark-256.png" alt="" width="214" height="256"></span>
+          <div><p class="agent__name">Summerville agent</p><p class="agent__role">Replies within one working day</p></div>
+        </div>
+        <h2 class="h3" id="viewing-title">Book a free viewing</h2>
+        <form class="lead-form" novalidate data-lead-form data-subject="Viewing request" data-success-title="Viewing request ready">
+          <input type="hidden" name="property" data-label="Property" data-p="form-property">
+          <div class="field"><label class="field__label" for="vw-name">Full name</label><input class="field__input" type="text" id="vw-name" name="name" data-label="Full name" required autocomplete="name" maxlength="160" aria-describedby="vw-name-err"><p class="field__error" id="vw-name-err" data-error-for="name"></p></div>
+          <div class="field"><label class="field__label" for="vw-phone">Mobile number</label><input class="field__input" type="tel" id="vw-phone" name="phone" data-label="Mobile number" required autocomplete="tel" inputmode="tel" maxlength="160" aria-describedby="vw-phone-err"><p class="field__error" id="vw-phone-err" data-error-for="phone"></p></div>
+          <div class="field"><label class="field__label" for="vw-date">Preferred date <span class="field__opt">(optional)</span></label><input class="field__input" type="date" id="vw-date" name="date" data-label="Preferred date" maxlength="160" aria-describedby="vw-date-err"><p class="field__error" id="vw-date-err" data-error-for="date"></p></div>
+          <div class="field"><label class="field__label" for="vw-message">Message <span class="field__opt">(optional)</span></label><textarea class="field__input" id="vw-message" name="message" data-label="Message" placeholder="Any questions about this home?" rows="4" maxlength="1000" aria-describedby="vw-message-err"></textarea><p class="field__error" id="vw-message-err" data-error-for="message"></p></div>
+          <button class="btn btn--gold btn--block" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Request viewing</button>
+        </form>
+        <div class="viewing__direct">
+          <a class="btn btn--outline btn--block" href="tel:+2349168849997"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call (+234) 916-884-9997</a>
+          <a class="btn btn--block viewing__wa" href="https://wa.me/2349168849997" target="_blank" rel="noopener" data-p="wa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M19.1 4.9A9.9 9.9 0 0 0 3.6 16.8L2.2 22l5.3-1.4a9.9 9.9 0 0 0 4.7 1.2 9.9 9.9 0 0 0 7-16.9zM12.2 20.1a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3.1-.2-.3a8.2 8.2 0 1 1 7 3.9zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.8 6.8 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>WhatsApp about this home</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</article>
+
+<section class="section similar" aria-labelledby="similar-title" data-similar-section>
+  <div class="panel on-dark">
+    <div class="container">
+      <div class="similar__head">
+        <h2 class="h2" id="similar-title">Similar properties</h2>
+        <div class="carousel-nav">
+          <button class="icon-btn icon-btn--dark icon-btn--lg" type="button" data-carousel-prev aria-label="Previous properties"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button class="icon-btn icon-btn--dark icon-btn--lg" type="button" data-carousel-next aria-label="Next properties"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="carousel" data-carousel>
+        <ul class="carousel__track carousel__track--3" role="list" tabindex="0" aria-label="Similar properties, scroll horizontally" data-similar></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a href="index.html" aria-label="Summerville Properties: home"><span class="logo logo--lg"><img class="logo__mark" src="images/logo-mark-256.png" alt="" width="214" height="256"><span class="logo__word"><span>Summerville</span><span>Properties</span></span></span></a>
+        <p class="site-footer__tagline">Your trusted partner in buying, selling and renting property across Lagos and Abuja since 2021.</p>
+        <ul class="site-footer__social" role="list">
+          <li><a class="icon-btn icon-btn--dark" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Summerville on Instagram"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a></li>
+          <li><a class="icon-btn icon-btn--dark" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Summerville on Facebook"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 21v-7.5h2.6l.4-3H14V8.6c0-.9.3-1.5 1.6-1.5H17V4.4A20 20 0 0 0 14.8 4C12.6 4 11 5.4 11 7.9v2.6H8.5v3H11V21"/></svg></a></li>
+          <li><a class="icon-btn icon-btn--dark" href="https://linkedin.com" target="_blank" rel="noopener" aria-label="Summerville on LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16M8 7.8v.2M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6v3"/></svg></a></li>
+          <li><a class="icon-btn icon-btn--dark" href="https://youtube.com" target="_blank" rel="noopener" aria-label="Summerville on YouTube"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9v6l5-3z" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+      <details class="fcol" open>
+        <summary class="fcol__title"><span>Properties</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="fcol__list" role="list"><li><a href="properties.html?mode=sale">Properties for sale</a></li><li><a href="properties.html?mode=rent">Properties for rent</a></li><li><a href="sell.html">Sell your property</a></li><li><a href="sell.html#valuation">Free valuation</a></li></ul>
+      </details>
+      <details class="fcol" open>
+        <summary class="fcol__title"><span>Company</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="fcol__list" role="list"><li><a href="about.html">About us</a></li><li><a href="about.html#services">Our services</a></li><li><a href="about.html#team">Our professionals</a></li><li><a href="contact.html">Contact us</a></li></ul>
+      </details>
+      <details class="fcol" open>
+        <summary class="fcol__title"><span>Popular areas</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="fcol__list" role="list"><li><a href="properties.html?area=Lekki%20Phase%201">Lekki Phase 1</a></li><li><a href="properties.html?area=Ikoyi">Ikoyi</a></li><li><a href="properties.html?area=Victoria%20Island">Victoria Island</a></li><li><a href="properties.html?area=Maitama">Maitama</a></li><li><a href="properties.html?area=Asokoro">Asokoro</a></li></ul>
+      </details>
+      <details class="fcol" open>
+        <summary class="fcol__title"><span>Contact us</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="fcol__list" role="list">
+          <li><a href="tel:+2349168849997"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(+234) 916-884-9997</span></a></li>
+          <li><a href="mailto:contact@summervilleproperty.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>contact@summervilleproperty.com</span></a></li>
+          <li><span class="fcol__addr"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Pleasant View Estate</span></span></li>
+          <li><span class="fcol__addr"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon–Fri: 9AM – 5PM</span></span></li>
+        </ul>
+      </details>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> Summerville Properties. All rights reserved.</p>
+      <ul role="list">
+        <li><a href="contact.html">Book an appointment</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING BUTTONS + NOTIFICATIONS ============ -->
+<div class="floating">
+  <button class="to-top" type="button" aria-label="Back to top" data-to-top>
+    <svg class="to-top__ring" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22" pathLength="1"/><circle class="to-top__progress" cx="24" cy="24" r="22" pathLength="1" data-to-top-progress/></svg>
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+  <a class="wa-btn" href="https://wa.me/2349168849997" target="_blank" rel="noopener" data-wa-link aria-label="Chat with us on WhatsApp"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M19.1 4.9A9.9 9.9 0 0 0 3.6 16.8L2.2 22l5.3-1.4a9.9 9.9 0 0 0 4.7 1.2 9.9 9.9 0 0 0 7-16.9zM12.2 20.1a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3.1-.2-.3a8.2 8.2 0 1 1 7 3.9zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.8 6.8 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg></a>
+</div>
+<section class="toaster" aria-label="Notifications" data-toaster><ol aria-live="polite"></ol></section>
+
+</body>
+</html>
