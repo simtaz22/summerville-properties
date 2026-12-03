@@ -622,6 +622,8 @@ select.field__input {
 .site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-4); margin-top: var(--s-7); padding-top: var(--s-6); border-top: 1px solid var(--c-line-inverse); font-size: var(--fs-xs); color: var(--c-text-inverse-muted); }
 .site-footer__bottom ul { display: flex; flex-wrap: wrap; gap: var(--s-6); margin: 0; padding: 0; list-style: none; }
 .site-footer__bottom a { display: inline-flex; min-height: var(--tap); align-items: center; }
+/* Keep the last footer row clear of the fixed WhatsApp / back-to-top buttons in the bottom-right corner */
+.site-footer__bottom { padding-right: 72px; }
 @media (min-width: 900px) {
   .site-footer__top { grid-template-columns: 1.6fr repeat(4, 1fr); gap: var(--s-7); }
   .site-footer__brand { padding-bottom: 0; }

@@ -7,3 +7,6 @@ images/Renderings/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Link-preview image (used by WhatsApp/Facebook when the site is shared)
+!images/share-preview.jpg

@@ -52,3 +52,21 @@ PHOTOS
 
 PUBLISHING
   Upload the whole folder to any web host (Netlify, cPanel, GitHub Pages…).
+
+GOING LIVE ON YOUR OWN DOMAIN
+-----------------------------
+The link-preview picture (what WhatsApp / Facebook show when someone shares the site)
+must be a full web address. It currently points at the GitHub Pages copy:
+  https://simtaz22.github.io/summerville-properties/images/share-preview.jpg
+When the site moves to its own domain, find-and-replace
+  https://simtaz22.github.io/summerville-properties/
+with your new address (e.g. https://www.yourdomain.com/) in all six .html pages.
+Optional then: add a sitemap.xml listing each page with the new address.
+
+SOCIAL MEDIA BUTTONS
+--------------------
+The Instagram / Facebook / LinkedIn / YouTube buttons were removed from the footer
+because they did not point at real Summerville pages. To bring them back, add a
+<ul class="site-footer__social" role="list"> ... </ul> under the footer tagline on
+each page, with one <li><a class="icon-btn icon-btn--dark" href="YOUR PAGE LINK" ...>
+per account (the styling is still in css/global.css).
