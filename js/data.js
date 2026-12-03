@@ -12,7 +12,7 @@ window.SV_DATA = {
     phone: '(+234) 916-884-9997',
     phoneHref: 'tel:+2349168849997',
     whatsapp: '2349168849997',            // digits only, used for every WhatsApp link + form
-    email: 'contact@summervilleproperty.com',
+    email: 'summervilleproperties@outlook.com',
     address: 'Pleasant View Estate',
     hours: 'Mon–Fri: 9AM – 5PM'
   },
