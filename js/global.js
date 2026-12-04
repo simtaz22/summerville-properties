@@ -353,14 +353,16 @@
   }
   function waLink(text) { return 'https://wa.me/' + (DATA.company.whatsapp || '') + '?text=' + encodeURIComponent(text); }
   function composeMessage(form) {
-    var lines = [form.dataset.subject || 'Website enquiry'];
+    // One line per question; several ticked boxes for the same question are joined with commas
+    var order = [], values = {};
     $$('input, select, textarea', form).forEach(function (el) {
-      if (!el.name || el.type === 'hidden' && el.name !== 'property' || el.type === 'radio' && !el.checked) return;
+      if (!el.name || el.type === 'hidden' && el.name !== 'property' || (el.type === 'radio' || el.type === 'checkbox') && !el.checked) return;
       var v = clean(el.value, el.tagName === 'TEXTAREA' ? 1000 : 200); if (!v) return;
       var label = el.dataset.label || el.name;
-      lines.push(label + ': ' + v);
+      if (!values[label]) { values[label] = []; order.push(label); }
+      values[label].push(v);
     });
-    return lines.join('\n');
+    return [form.dataset.subject || 'Website enquiry'].concat(order.map(function (l) { return l + ': ' + values[l].join(', '); })).join('\n');
   }
   function initForms() {
     $$('form[data-lead-form]').forEach(function (form) {
@@ -458,7 +460,8 @@
   window.SV = {
     data: DATA, $: $, $$: $$, esc: esc, icon: icon, reduced: reduced, hasGsap: hasGsap, nf: nf,
     money: money, moneyText: moneyText, where: where, findListing: findListing, cardHTML: cardHTML,
-    toast: toast, initCarousel: initCarousel, animateCount: animateCount, waLink: waLink
+    toast: toast, initCarousel: initCarousel, animateCount: animateCount, waLink: waLink,
+    sendsToWhatsApp: !FORM_ENDPOINT
   };
 
   // Boot shared behaviour. Page scripts (loaded after this file) add their own.
