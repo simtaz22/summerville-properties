@@ -14,6 +14,7 @@ window.SV_DATA = {
     whatsapp: '2349168849997',            // digits only, used for every WhatsApp link + form
     email: 'summervilleproperties@outlook.com',
     address: 'Pleasant View Estate',
+    mapUrl: 'https://www.google.com/maps?cid=15897292870554737099', // office location on Google Maps
     hours: 'Mon–Fri: 9AM – 5PM'
   },
 
