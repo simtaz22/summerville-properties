@@ -10,6 +10,3 @@ desktop.ini
 
 # Link-preview image (used by WhatsApp/Facebook when the site is shared)
 !images/share-preview.jpg
-
-# Team photo slots on the About page
-!images/team-*.jpg
