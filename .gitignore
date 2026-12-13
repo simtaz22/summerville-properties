@@ -10,3 +10,10 @@ desktop.ini
 
 # Link-preview image (used by WhatsApp/Facebook when the site is shared)
 !images/share-preview.jpg
+
+# Raw photo folders and zips (originals stay on this computer)
+images/ikota/
+images/lekki phase one/
+images/Royal Garden, Ajah/
+images/team/
+*.zip
